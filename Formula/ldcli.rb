@@ -5,20 +5,20 @@
 class Ldcli < Formula
   desc "The official command line interface for managing LaunchDarkly feature flags."
   homepage "https://launchdarkly.com"
-  version "3.16.0"
+  version "4.0.2"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/launchdarkly/ldcli/releases/download/v3.16.0/ldcli_3.16.0_darwin_amd64.tar.gz"
-      sha256 "29221884413c241c0da1799ff4868475061e08ff123bbc5e18011b62bb7f9de4"
+      url "https://github.com/launchdarkly/ldcli/releases/download/v4.0.2/ldcli_4.0.2_darwin_amd64.tar.gz"
+      sha256 "ca63156440cd7742fa766394afc5323202c0285ab97b7e0aba8f6b45119864ea"
 
       def install
         bin.install "ldcli"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/launchdarkly/ldcli/releases/download/v3.16.0/ldcli_3.16.0_darwin_arm64.tar.gz"
-      sha256 "61ef111b8a13dc9ae48d0a8c93685124666c5384097bac995ef3df76f9ecc0ba"
+      url "https://github.com/launchdarkly/ldcli/releases/download/v4.0.2/ldcli_4.0.2_darwin_arm64.tar.gz"
+      sha256 "b5cd34e442a76a5c8b143225c05ae20db3db85a8d8819a549ebf5f7f1e98a4a8"
 
       def install
         bin.install "ldcli"
@@ -28,15 +28,15 @@ class Ldcli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/launchdarkly/ldcli/releases/download/v3.16.0/ldcli_3.16.0_linux_amd64.tar.gz"
-      sha256 "13db73a68634e180420eb89528573bbec4a262a10f34190429abee8022ff4af2"
+      url "https://github.com/launchdarkly/ldcli/releases/download/v4.0.2/ldcli_4.0.2_linux_amd64.tar.gz"
+      sha256 "8c46ef4830d2c3fe360b8daca9691c043c93ff832c3cca508e789ac365f56653"
       def install
         bin.install "ldcli"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/launchdarkly/ldcli/releases/download/v3.16.0/ldcli_3.16.0_linux_arm64.tar.gz"
-      sha256 "20b8f40731aa80cb59945d2f68ea99fa574533954d62202cfa720fdf62048b83"
+      url "https://github.com/launchdarkly/ldcli/releases/download/v4.0.2/ldcli_4.0.2_linux_arm64.tar.gz"
+      sha256 "feca79daa1e6bb7c0273a8c2a8254d27df0a2b3a3bd1a4524d6fb5d135e0b0b4"
       def install
         bin.install "ldcli"
       end
